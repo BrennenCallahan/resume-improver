@@ -1,0 +1,10 @@
+Senior Data Analyst - Logistics
+
+We are looking for a Senior Data Analyst to own reporting and forecasting for our operations teams.
+Requirements:
+- 5+ years of experience in data analysis, SQL and Python
+- Experience building dashboards in Tableau or Power BI
+- Experience with Snowflake or a modern data warehouse, and dbt
+- Strong stakeholder management and forecasting skills
+- Experience with A/B testing and KPI definition
+- Ability to mentor junior analysts

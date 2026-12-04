@@ -1,0 +1,30 @@
+Dana K. Whitfield
+Seattle, WA | (206) 555-0123 | dana.whitfield@example.com | linkedin.com/in/danawhitfield
+
+PROFESSIONAL SUMMARY
+Backend software engineer with 8+ years of experience building payment and logistics platforms in Python, Go and AWS. Led migrations that cut infrastructure cost and improved reliability for 2M+ users.
+
+SKILLS
+Languages: Python, Go, SQL, TypeScript
+Cloud & Tools: AWS, Docker, Kubernetes, Terraform, PostgreSQL, Redis, Kafka, Git, CI/CD
+Practices: Agile, Scrum, Microservices, REST APIs, Unit Testing
+
+WORK EXPERIENCE
+Senior Software Engineer
+Northwind Commerce, Seattle, WA | Mar 2021 - Present
+- Architected a Kafka-based event pipeline processing 12M events per day, reducing order latency by 35%
+- Led migration of 14 microservices to Kubernetes on AWS, cutting infrastructure cost by $240K annually
+- Mentored 5 junior engineers and introduced code-review standards that lowered production defects by 22%
+- Designed REST APIs serving 2M+ monthly users with 99.95% uptime
+
+Software Engineer
+Harbor Logistics, Portland, OR | Jun 2017 - Feb 2021
+- Built a Python route-optimization service that reduced fuel spend by 11% across 300 vehicles
+- Automated deployments with Terraform and Jenkins, shortening release cycles from 2 weeks to 2 days
+- Implemented PostgreSQL query tuning that improved report speed by 60%
+
+EDUCATION
+Bachelor of Science in Computer Science, University of Washington, 2017
+
+CERTIFICATIONS
+AWS Certified Solutions Architect - Associate, 2022

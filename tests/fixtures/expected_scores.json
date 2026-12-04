@@ -1,0 +1,310 @@
+{
+  "good_resume.txt": {
+    "after": {
+      "categories": {
+        "bullets": 100,
+        "contact": 100,
+        "dates": 100.0,
+        "education": 100,
+        "experience": 100,
+        "formatting": 100,
+        "keywords": 100.0,
+        "length": 67.2,
+        "sections": 100,
+        "skills": 100
+      },
+      "grade": "A",
+      "overall": 98.8,
+      "profiles": {
+        "Keyword matcher (Jobscan / SmartRecruiters style)": 99.3,
+        "LLM resume screener (GPT-style rankers)": 97.7,
+        "Legacy strict parser (Taleo / iCIMS style)": 99.3,
+        "Modern lenient parser (Greenhouse / Lever / Ashby style)": 98.4,
+        "Structured-field parser (Workday / SuccessFactors style)": 99.0
+      }
+    },
+    "before": {
+      "categories": {
+        "bullets": 100,
+        "contact": 100,
+        "dates": 100.0,
+        "education": 100,
+        "experience": 100,
+        "formatting": 100,
+        "keywords": 100.0,
+        "length": 66.7,
+        "sections": 100,
+        "skills": 100
+      },
+      "grade": "A",
+      "overall": 98.7,
+      "profiles": {
+        "Keyword matcher (Jobscan / SmartRecruiters style)": 99.3,
+        "LLM resume screener (GPT-style rankers)": 97.7,
+        "Legacy strict parser (Taleo / iCIMS style)": 99.3,
+        "Modern lenient parser (Greenhouse / Lever / Ashby style)": 98.3,
+        "Structured-field parser (Workday / SuccessFactors style)": 99.0
+      }
+    }
+  },
+  "good_single_column.pdf": {
+    "after": {
+      "categories": {
+        "bullets": 100,
+        "contact": 100,
+        "dates": 100.0,
+        "education": 100,
+        "experience": 100,
+        "formatting": 100,
+        "keywords": 100.0,
+        "length": 65.0,
+        "sections": 100,
+        "skills": 100
+      },
+      "grade": "A",
+      "overall": 98.7,
+      "profiles": {
+        "Keyword matcher (Jobscan / SmartRecruiters style)": 99.3,
+        "LLM resume screener (GPT-style rankers)": 97.5,
+        "Legacy strict parser (Taleo / iCIMS style)": 99.3,
+        "Modern lenient parser (Greenhouse / Lever / Ashby style)": 98.2,
+        "Structured-field parser (Workday / SuccessFactors style)": 99.0
+      }
+    },
+    "before": {
+      "categories": {
+        "bullets": 100,
+        "contact": 100,
+        "dates": 100.0,
+        "education": 100,
+        "experience": 100,
+        "formatting": 100,
+        "keywords": 100.0,
+        "length": 64.5,
+        "sections": 100,
+        "skills": 100
+      },
+      "grade": "A",
+      "overall": 98.7,
+      "profiles": {
+        "Keyword matcher (Jobscan / SmartRecruiters style)": 99.3,
+        "LLM resume screener (GPT-style rankers)": 97.5,
+        "Legacy strict parser (Taleo / iCIMS style)": 99.3,
+        "Modern lenient parser (Greenhouse / Lever / Ashby style)": 98.2,
+        "Structured-field parser (Workday / SuccessFactors style)": 98.9
+      }
+    }
+  },
+  "messy_resume.docx": {
+    "after": {
+      "categories": {
+        "bullets": 82.0,
+        "contact": 80.0,
+        "dates": 100.0,
+        "education": 75.0,
+        "experience": 100,
+        "formatting": 100,
+        "keywords": 35.7,
+        "length": 46.0,
+        "sections": 100,
+        "skills": 82.5
+      },
+      "grade": "B",
+      "overall": 81.3,
+      "profiles": {
+        "Keyword matcher (Jobscan / SmartRecruiters style)": 72.3,
+        "LLM resume screener (GPT-style rankers)": 77.2,
+        "Legacy strict parser (Taleo / iCIMS style)": 87.7,
+        "Modern lenient parser (Greenhouse / Lever / Ashby style)": 82.0,
+        "Structured-field parser (Workday / SuccessFactors style)": 87.4
+      }
+    },
+    "before": {
+      "categories": {
+        "bullets": 55.0,
+        "contact": 47.5,
+        "dates": 100.0,
+        "education": 75.0,
+        "experience": 100,
+        "formatting": 70,
+        "keywords": 35.7,
+        "length": 45.8,
+        "sections": 75,
+        "skills": 67.5
+      },
+      "grade": "D",
+      "overall": 68.0,
+      "profiles": {
+        "Keyword matcher (Jobscan / SmartRecruiters style)": 61.1,
+        "LLM resume screener (GPT-style rankers)": 63.3,
+        "Legacy strict parser (Taleo / iCIMS style)": 71.8,
+        "Modern lenient parser (Greenhouse / Lever / Ashby style)": 68.5,
+        "Structured-field parser (Workday / SuccessFactors style)": 75.5
+      }
+    }
+  },
+  "messy_resume.pdf": {
+    "after": {
+      "categories": {
+        "bullets": 82.0,
+        "contact": 90.0,
+        "dates": 100.0,
+        "education": 75.0,
+        "experience": 100,
+        "formatting": 100,
+        "keywords": 35.7,
+        "length": 46.5,
+        "sections": 100,
+        "skills": 82.5
+      },
+      "grade": "B",
+      "overall": 82.4,
+      "profiles": {
+        "Keyword matcher (Jobscan / SmartRecruiters style)": 73.1,
+        "LLM resume screener (GPT-style rankers)": 77.7,
+        "Legacy strict parser (Taleo / iCIMS style)": 89.2,
+        "Modern lenient parser (Greenhouse / Lever / Ashby style)": 83.5,
+        "Structured-field parser (Workday / SuccessFactors style)": 88.6
+      }
+    },
+    "before": {
+      "categories": {
+        "bullets": 55.0,
+        "contact": 90.0,
+        "dates": 100.0,
+        "education": 75.0,
+        "experience": 100,
+        "formatting": 85,
+        "keywords": 35.7,
+        "length": 45.8,
+        "sections": 75,
+        "skills": 67.5
+      },
+      "grade": "C",
+      "overall": 74.0,
+      "profiles": {
+        "Keyword matcher (Jobscan / SmartRecruiters style)": 65.4,
+        "LLM resume screener (GPT-style rankers)": 65.9,
+        "Legacy strict parser (Taleo / iCIMS style)": 80.8,
+        "Modern lenient parser (Greenhouse / Lever / Ashby style)": 75.9,
+        "Structured-field parser (Workday / SuccessFactors style)": 82.1
+      }
+    }
+  },
+  "messy_resume.txt": {
+    "after": {
+      "categories": {
+        "bullets": 71.9,
+        "contact": 90.0,
+        "dates": 79.2,
+        "education": 90.0,
+        "experience": 100,
+        "formatting": 100,
+        "keywords": 100.0,
+        "length": 65.8,
+        "sections": 100,
+        "skills": 97.1
+      },
+      "grade": "A",
+      "overall": 92.0,
+      "profiles": {
+        "Keyword matcher (Jobscan / SmartRecruiters style)": 94.9,
+        "LLM resume screener (GPT-style rankers)": 87.3,
+        "Legacy strict parser (Taleo / iCIMS style)": 93.9,
+        "Modern lenient parser (Greenhouse / Lever / Ashby style)": 91.8,
+        "Structured-field parser (Workday / SuccessFactors style)": 92.2
+      }
+    },
+    "before": {
+      "categories": {
+        "bullets": 46.7,
+        "contact": 90.0,
+        "dates": 71.2,
+        "education": 90.0,
+        "experience": 96.5,
+        "formatting": 84,
+        "keywords": 100.0,
+        "length": 66.8,
+        "sections": 72.5,
+        "skills": 85.4
+      },
+      "grade": "B",
+      "overall": 82.7,
+      "profiles": {
+        "Keyword matcher (Jobscan / SmartRecruiters style)": 86.9,
+        "LLM resume screener (GPT-style rankers)": 75.4,
+        "Legacy strict parser (Taleo / iCIMS style)": 84.0,
+        "Modern lenient parser (Greenhouse / Lever / Ashby style)": 83.5,
+        "Structured-field parser (Workday / SuccessFactors style)": 83.7
+      }
+    }
+  },
+  "messy_resume.txt+jd": {
+    "after": {
+      "overall": 90.6
+    },
+    "before": {
+      "categories": {
+        "bullets": 46.7,
+        "contact": 90.0,
+        "dates": 71.2,
+        "education": 90.0,
+        "experience": 96.5,
+        "formatting": 84,
+        "keywords": 90.1,
+        "length": 66.8,
+        "sections": 72.5,
+        "skills": 85.4
+      },
+      "overall": 81.4
+    }
+  },
+  "word_like.docx": {
+    "after": {
+      "categories": {
+        "bullets": 100,
+        "contact": 100,
+        "dates": 100.0,
+        "education": 100,
+        "experience": 100,
+        "formatting": 100,
+        "keywords": 100.0,
+        "length": 50.5,
+        "sections": 100,
+        "skills": 96.5
+      },
+      "grade": "A",
+      "overall": 97.8,
+      "profiles": {
+        "Keyword matcher (Jobscan / SmartRecruiters style)": 98.4,
+        "LLM resume screener (GPT-style rankers)": 96.2,
+        "Legacy strict parser (Taleo / iCIMS style)": 98.8,
+        "Modern lenient parser (Greenhouse / Lever / Ashby style)": 97.1,
+        "Structured-field parser (Workday / SuccessFactors style)": 98.3
+      }
+    },
+    "before": {
+      "categories": {
+        "bullets": 100,
+        "contact": 100,
+        "dates": 100.0,
+        "education": 100,
+        "experience": 100,
+        "formatting": 100,
+        "keywords": 100.0,
+        "length": 49.8,
+        "sections": 100,
+        "skills": 85.2
+      },
+      "grade": "A",
+      "overall": 96.5,
+      "profiles": {
+        "Keyword matcher (Jobscan / SmartRecruiters style)": 96.3,
+        "LLM resume screener (GPT-style rankers)": 95.0,
+        "Legacy strict parser (Taleo / iCIMS style)": 98.0,
+        "Modern lenient parser (Greenhouse / Lever / Ashby style)": 95.7,
+        "Structured-field parser (Workday / SuccessFactors style)": 97.6
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+JORDAN M. REYES
+★ jordan.reyes@example.com ★ 512.555.0142 ★ Austin, TX
+
+I am a hard-working, results-driven team player with a proven track record in data and analytics. I'm passionate about turning data into insights and I'm a self-starter who thinks outside the box.
+
+MY JOURNEY
+
+Senior Data Analyst, BrightPath Logistics Inc., Austin, TX    03/2021 – Present
+► Responsible for building weekly dashboards for the operations team
+► Worked on migrating reports from Excel to Tableau
+► Helped the finance team with forecasting
+► I managed a team of 3 junior analysts and ran weekly standups
+► Duties included cleaning data and writing SQL queries against the Postgres warehouse
+
+Data Analyst — Lone Star Health Partners LLC — Dallas, TX — June 2018 to Feb 2021
+✓ Created monthly KPI reports that reduced reporting time by 30%
+✓ Assisted with A/B testing of patient outreach emails
+✓ Was in charge of maintaining the data dictionary
+✓ Built a Python script to automate invoice reconciliation, saving 12 hours per week
+
+Business Intelligence Intern, Texas State University, 2017
+Worked with the registrar's office to analyze enrollment data. Built reports in Excel and learned SQL. Presented findings to the dean.
+
+EDUCATION
+B.S. Statistics, Texas State Univ.
+
+TOOLBOX
+SQL, Python, Tableau, Excel, Power BI, Postgres, git
+
+Interests
+Hiking, board games, photography, 🎸 guitar
