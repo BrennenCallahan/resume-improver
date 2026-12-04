@@ -31,6 +31,21 @@ Output folder (default `<resume folder>/ats_output`): `<name>_improved.pdf`, `.d
 `--formats pdf,docx,txt` chooses which improved files to write; `--json` adds a machine-readable report;
 `--profiles-file` swaps in your own ATS weightings (see [docs/SCORING.md](docs/SCORING.md)).
 
+## Web version
+
+`web/` holds a Streamlit page and a Dockerfile, so the same checker can run as a website: visitors upload a resume,
+read the scores and suggestions in the browser, and download the improved PDF, Word and text files.
+
+```
+pip install ".[web]"
+cd web && streamlit run app.py          # http://localhost:8501
+```
+
+The upload checks (file type, size, zip-bomb guard, concurrency cap) live in a framework-free service layer that is
+tested without Streamlit. Hosting steps and a pre-launch checklist (HTTPS, rate limiting, a privacy notice) are in
+[web/README.md](web/README.md). The page and the Docker image have not been run on a real host yet; see that file's
+notes.
+
 ## What it does
 
 - Extracts text from `.pdf` / `.docx` / `.txt` / `.md` and flags layout problems (columns, tables, text boxes, images,
@@ -56,7 +71,9 @@ src/resume_ats/
   export/                pure-stdlib PDF, Word and text writers
   report/                terminal and Markdown reports
   gui/                   tkinter window, Windows launch helpers, one-click pypdf install
-tests/                   pytest suite (fixtures, regression scores, readers, writers, CLI, window, platform)
+  web/                   upload checks and analysis for the website (service.py), Streamlit page (ui.py)
+web/                     deploy files: app.py entry script, Dockerfile, requirements.txt, Streamlit config, README
+tests/                   pytest suite (fixtures, regression scores, readers, writers, CLI, window, platform, web)
 docs/                    ARCHITECTURE.md, SCORING.md
 ```
 
@@ -64,7 +81,7 @@ docs/                    ARCHITECTURE.md, SCORING.md
 
 ```
 pip install -e ".[dev]"
-pytest                   # needs no display: the window is tested against a stand-in for tkinter
+pytest                   # needs no display or Streamlit: the window and the web page use stand-ins for tkinter / st
 ruff check .
 mypy
 ```

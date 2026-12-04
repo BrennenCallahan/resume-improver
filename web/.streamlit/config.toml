@@ -1,0 +1,10 @@
+# Picked up when you run `streamlit run app.py` from inside this folder. The Dockerfile sets the same values.
+[server]
+headless = true
+maxUploadSize = 5            # MB; the app also checks size itself
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

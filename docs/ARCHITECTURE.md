@@ -15,8 +15,11 @@ rewrite       Parsed + Analysis -> Improved (struct, notes, changes, to-do)
 export        struct -> .pdf / .docx / .txt
 report        Analysis/Improved -> terminal and Markdown reports
 pipeline      process(): the whole run, shared by the CLI and the window
-cli, gui      user interfaces
+cli, gui, web user interfaces
 ```
+
+`web` is the only layer that uses an optional third-party dependency (Streamlit), and the package never imports it:
+`web/app.py` imports Streamlit and passes it to `ui.render(st)`, so the CLI, the window and the tests run without it.
 
 ## Data flow
 
@@ -46,6 +49,11 @@ what an ATS would get back, not the in-memory structure.
   names to exercise the Windows paths on any operating system.
 - **The window is thin.** `gui/app.py` only builds widgets and calls `pipeline.process`. It writes results to a
   temporary folder and copies them where the user chooses with **Download**.
+- **The website is two thin layers over `pipeline.process`.** `web/service.py` is framework-free: it validates an
+  upload (extension allowlist, size caps, magic bytes, a zip-bomb guard, text and keyword limits), runs the normal
+  pipeline in a private temporary folder under a fixed file name (the visitor's name is never used as a path), returns
+  plain data and bytes, and limits concurrent analyses. `web/ui.py` only draws that data and keeps the latest result in
+  `st.session_state`. `web/app.py` (in the repo's `web/` folder, not the package) is the entry point a host runs.
 - **Behaviour is pinned by tests.** `tests/fixtures/expected_scores.json` was recorded from the original single-file
   program; the regression tests fail if a refactor moves a score.
 
@@ -67,5 +75,8 @@ and the `--formats` option.
 ## Testing
 
 `pytest` runs without a display or Tk: `tests/fake_tk.py` records widget calls so `tests/test_gui.py` can drive the
-window. `tests/test_platform.py` simulates the Windows double-click path. PDF reader tests that need `pypdf` or
+window. `tests/fake_st.py` does the same for Streamlit, so `tests/test_web_ui.py` covers the page flow, error paths and
+the deploy script, while `tests/test_web_service.py` covers upload validation, temp-folder cleanup and the busy limit.
+Neither runs a real Streamlit server or builds the Docker image. `tests/test_platform.py` simulates the Windows
+double-click path. PDF reader tests that need `pypdf` or
 `pdftotext` skip themselves when neither is installed.
